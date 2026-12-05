@@ -18,7 +18,7 @@ jobs:
 
     steps:
       - name: Check out repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
 
       - name: Set up repository tools
         uses: ./.github/actions/setup-tools
@@ -40,7 +40,7 @@ jobs:
           permission-contents: write
 
       - name: Check out profiles repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           repository: sitcon-tw/credits-profiles
           path: tmp/credits-profiles
